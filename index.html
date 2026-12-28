@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SAGA — Control de Negocio · Navarro</title>
+    <link rel="icon" href="./assets/img/logo_perfil.jpg" />
+    <link rel="stylesheet" href="./src/ui/styles/main.css" />
+</head>
+
+<body>
+    <header class="topbar">
+        <div class="container topbar__inner">
+            <div class="brand">
+                <img src="./assets/img/logo_perfil.jpg" alt="Logo SAGA Control de Negocio" class="brand__logo" />
+                <div>
+                    <strong class="brand__name">SAGA</strong>
+                    <span class="brand__sub">Control de Negocio · Por Navarro <img src="./assets/img/ve.svg"
+                            alt="Venezuela" class="flag-inline" /></span>
+                </div>
+            </div>
+            <a class="btn btn--primary" id="wa-top" href="#" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero reveal">
+            <div class="hero__text">
+                <span class="badge">Windows 10/11 · Base local SQLite · Pago único</span>
+                <h1>Lleva tus cuentas sin perder un centavo</h1>
+                <p class="lead">Licencia digital de pago único por <strong>$140 USD</strong> (referencia BCV en
+                    bolívares), con entrega vía email o Google Drive. Software de escritorio para pequeños y medianos
+                    comercios que opera sin internet.</p>
+                <div class="hero__actions">
+                    <a class="btn btn--primary" id="wa-hero" href="#" target="_blank" rel="noopener">Pedir
+                        información</a>
+                </div>
+            </div>
+            <div class="hero__media">
+                <div class="video-box" id="video-slot"></div>
+            </div>
+        </section>
+
+        <section class="section reveal" id="demo-video">
+            <h2>Operación en mostrador</h2>
+            <aside class="video-pip" aria-label="Contexto de operación en mostrador">
+                <video class="video-pip__media" src="./assets/video/ambiente-mostrador.mp4" autoplay muted loop
+                    playsinline preload="metadata"></video>
+            </aside>
+        </section>
+
+        <section class="section reveal">
+            <h2>Módulos del sistema</h2>
+            <div class="tabs" id="module-tabs" role="tablist"></div>
+            <div class="panel" id="module-panel"></div>
+        </section>
+
+        <section class="section reveal">
+            <h2>Licencia y alcance</h2>
+            <div class="details-grid" id="license-details"></div>
+        </section>
+
+        <section class="section reveal">
+            <h2>Preguntas frecuentes</h2>
+            <div class="faq-list" id="faq-list"></div>
+        </section>
+    </main>
+
+    <footer class="footer container">
+        <p>SAGA — Control de Negocio · Desarrollado por Navarro <img src="./assets/img/ve.svg" alt="Venezuela"
+                class="flag-inline" /> · <span id="copy-status" aria-live="polite"></span></p>
+    </footer>
+
+    <div id="intro-negocio" class="intro-overlay" aria-label="Presentación de SAGA Control de Negocio">
+        <div class="intro-card">
+            <video id="intro-video" class="intro-video" src="./assets/video/intro-caja.mp4" autoplay muted playsinline
+                preload="metadata"></video>
+            <div class="intro-scrim"></div>
+            <div class="intro-flash" aria-hidden="true">
+                <span class="intro-flash__item">SAGA — Control de Negocio</span>
+                <span class="intro-flash__item">Lleva tus finanzas sin perder un solo centavo</span>
+            </div>
+            <div class="intro-actions">
+                <button type="button" id="btn-saltar-intro" class="intro-btn">Entrar / Saltar</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="./assets/js/intro-negocio.js" defer></script>
+    <script type="module" src="./src/ui/main.js?v=202612281012"></script>
+
+</body>
+
+</html>
